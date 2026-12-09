@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/ghdguswh0503-coder/2026Movie.git/static/css/main.7dbdd7fe.css",
+    "main.js": "/ghdguswh0503-coder/2026Movie.git/static/js/main.3f0c7000.js",
+    "static/media/logo-YTS.svg": "/ghdguswh0503-coder/2026Movie.git/static/media/logo-YTS.b31823d9f2c0f7fa4a3e3ddcdf9e9419.svg",
+    "index.html": "/ghdguswh0503-coder/2026Movie.git/index.html",
+    "main.7dbdd7fe.css.map": "/ghdguswh0503-coder/2026Movie.git/static/css/main.7dbdd7fe.css.map",
+    "main.3f0c7000.js.map": "/ghdguswh0503-coder/2026Movie.git/static/js/main.3f0c7000.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7dbdd7fe.css",
+    "static/js/main.3f0c7000.js"
+  ]
+}
