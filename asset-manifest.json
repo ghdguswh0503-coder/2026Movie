@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/2026Movie/static/css/main.7dbdd7fe.css",
-    "main.js": "/2026Movie/static/js/main.7d810922.js",
+    "main.js": "/2026Movie/static/js/main.7d87cf93.js",
     "static/media/logo-YTS.svg": "/2026Movie/static/media/logo-YTS.b31823d9f2c0f7fa4a3e3ddcdf9e9419.svg",
     "index.html": "/2026Movie/index.html",
     "main.7dbdd7fe.css.map": "/2026Movie/static/css/main.7dbdd7fe.css.map",
-    "main.7d810922.js.map": "/2026Movie/static/js/main.7d810922.js.map"
+    "main.7d87cf93.js.map": "/2026Movie/static/js/main.7d87cf93.js.map"
   },
   "entrypoints": [
     "static/css/main.7dbdd7fe.css",
-    "static/js/main.7d810922.js"
+    "static/js/main.7d87cf93.js"
   ]
 }
