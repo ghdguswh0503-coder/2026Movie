@@ -2,7 +2,7 @@
   "name": "yts",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://github.com/ghdguswh0503-coder/2026Movie.git",
+  "homepage": "https://ghdguswh0503-coder.github.io/2026Movie/",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
